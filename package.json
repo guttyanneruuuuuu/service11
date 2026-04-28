@@ -1,0 +1,12 @@
+{
+  "name": "puniscope-service11",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PuniScope: free viral idea, monetization and PDCA card generator.",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "test": "node --check app.js && python3 - <<'PY'\nfrom pathlib import Path\nfor name in ['index.html','styles.css','app.js','_headers','_redirects']:\n    assert Path(name).exists(), f'{name} missing'\nprint('static checks passed')\nPY"
+  },
+  "keywords": ["static", "viral", "pdca", "punipuni"],
+  "license": "UNLICENSED"
+}

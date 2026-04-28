@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PuniScopeは、個人クリエイターや小さなお店のネタをSNSで拡散しやすい限定企画・収益化設計・PDCA計画・シェアカードに変える無料ブラウザサービスです。">
+  <meta name="theme-color" content="#ff8ad8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta property="og:title" content="PuniScope - ぷにぷに企画を一瞬でSNS化">
+  <meta property="og:description" content="個人クリエイターや小さなお店が無料で使える、バズ企画・収益化・PDCA・シェアカード生成ツール。">
+  <meta property="og:type" content="website">
+  <title>PuniScope | ぷにぷにバズ企画メーカー</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23ff8ad8'/%3E%3Ccircle cx='24' cy='27' r='5' fill='%23fff'/%3E%3Ccircle cx='42' cy='27' r='5' fill='%23fff'/%3E%3Cpath d='M22 42c8 6 18 6 24-1' stroke='%23fff' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#maker">本文へスキップ</a>
+  <div class="bg-blobs" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="メインナビゲーション">
+      <a class="brand" href="#top" aria-label="PuniScope home">
+        <span class="brand-mark">ぷ</span>
+        <span>PuniScope</span>
+      </a>
+      <div class="nav-actions">
+        <a href="#how">仕組み</a>
+        <a href="#monetize">収益化</a>
+        <button id="analyticsBtn" class="ghost-btn" type="button">Analytics</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">完全無料・登録なし・ブラウザ内完結</p>
+        <h1>小さな商品や活動を、<span>ぷにっと押される</span>限定企画に変える。</h1>
+        <p class="lead">PuniScopeは、個人クリエイター・小さなお店・フリーランスのネタから「SNS投稿したくなる限定キャンペーン」「収益化導線」「7日PDCA」を自動生成するサービスです。</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#maker">無料で企画を作る</a>
+          <button class="secondary-btn" id="randomDemo" type="button">すげーデモを見る</button>
+        </div>
+        <ul class="trust-list" aria-label="特徴">
+          <li>外部送信なし</li>
+          <li>共有URL生成</li>
+          <li>PNGカード保存</li>
+          <li>PDCA内蔵</li>
+        </ul>
+      </div>
+      <aside class="puni-device" aria-label="生成されるカードのプレビュー">
+        <div class="device-glow"></div>
+        <div class="sample-card">
+          <span class="pill">PUNI SCORE 92</span>
+          <h2>放課後だけの匿名ほめ交換所</h2>
+          <p>1日1回、誰かの努力をぷにっと押す。通知ではなく「翌朝に届く」から毎日戻りたくなる。</p>
+          <div class="mini-bars"><i class="w-90"></i><i class="w-80"></i><i class="w-85"></i></div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="maker" class="maker-shell">
+      <div class="section-heading">
+        <p class="eyebrow">Idea to Viral Launch</p>
+        <h2>30秒で、売れるかもしれない「ぷに限定オファー」を生成</h2>
+        <p>入力は端末内だけで処理。SNSに貼れるコピー、LP文言、価格案、検証KPIまでまとめます。勉強系ではなく、商品・作品・イベント向けです。</p>
+      </div>
+
+      <div class="maker-grid">
+        <form id="ideaForm" class="puni-panel" autocomplete="off">
+          <label>
+            <span>売りたい商品・活動</span>
+            <input name="skill" maxlength="60" required placeholder="例：ハンドメイド雑貨、古着屋、焼き菓子、写真撮影">
+          </label>
+          <label>
+            <span>ぷにっと変な売り方</span>
+            <input name="twist" maxlength="60" required placeholder="例：24時間限定、名前入り、雨の日だけ、開封音つき">
+          </label>
+          <label>
+            <span>届けたいお客さん</span>
+            <input name="audience" maxlength="60" required placeholder="例：週末に癒やされたい会社員、推し活女子、犬好き家族">
+          </label>
+          <label>
+            <span>お客さんのモヤモヤ</span>
+            <textarea name="pain" maxlength="180" required placeholder="例：かわいい物は欲しいけど、量産品だと少し物足りない。誰かに話したくなる理由が欲しい。"></textarea>
+          </label>
+          <div class="form-row">
+            <label>
+              <span>準備できる時間</span>
+              <select name="time">
+                <option>週末だけ</option>
+                <option>毎日30分</option>
+                <option>夜に2時間</option>
+                <option>1週間集中</option>
+              </select>
+            </label>
+            <label>
+              <span>収益化タイプ</span>
+              <select name="money">
+                <option>投げ銭</option>
+                <option>デジタル教材</option>
+                <option>サブスク</option>
+                <option>スポンサー</option>
+              </select>
+            </label>
+          </div>
+          <div class="consent-box">
+            <input id="safeMode" name="safeMode" type="checkbox" checked>
+            <label for="safeMode">個人情報・過度な煽り・景表法リスクを避ける安全表現にする</label>
+          </div>
+          <button class="primary-btn full" type="submit">ぷにっと生成する</button>
+        </form>
+
+        <section class="result-panel" aria-live="polite">
+          <div id="emptyState" class="empty-state">
+            <div class="squishy-orb">?</div>
+            <h3>ここに企画カードが出ます</h3>
+            <p>生成後、URL共有・PNG保存・PDCAログ作成ができます。</p>
+          </div>
+          <div id="resultState" class="hidden">
+            <div class="result-toolbar">
+              <span id="scoreBadge" class="pill">PUNI SCORE --</span>
+              <div>
+                <button id="copyLink" class="ghost-btn" type="button">URLコピー</button>
+                <button id="downloadCard" class="ghost-btn" type="button">PNG保存</button>
+              </div>
+            </div>
+            <article id="cardPreview" class="generated-card">
+              <p id="projectTag" class="eyebrow"></p>
+              <h3 id="projectName"></h3>
+              <p id="projectHook"></p>
+              <div id="scoreBars" class="score-bars"></div>
+            </article>
+            <div class="tabs" role="tablist" aria-label="生成結果">
+              <button class="tab active" type="button" data-tab="plan">企画</button>
+              <button class="tab" type="button" data-tab="money">収益</button>
+              <button class="tab" type="button" data-tab="pdca">PDCA</button>
+              <button class="tab" type="button" data-tab="share">拡散</button>
+            </div>
+            <div id="tabContent" class="tab-content"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="how" class="feature-grid">
+      <article class="feature-card"><span>01</span><h3>ぷにスコア</h3><p>拡散性・作りやすさ・収益性・安全性を入力から推定。次に直すべき弱点が見えます。</p></article>
+      <article class="feature-card"><span>02</span><h3>カード化</h3><p>結果を1枚の画像にして保存。X、Instagram、LINEで「これ作った」と言いやすい設計。</p></article>
+      <article class="feature-card"><span>03</span><h3>PDCAログ</h3><p>仮説・実験・指標・次の一手を7日分生成し、ローカル保存で改善を回せます。</p></article>
+    </section>
+
+    <section id="monetize" class="monetize section-grid">
+      <div>
+        <p class="eyebrow">Business Model</p>
+        <h2>個人でも無料で始められる収益化導線</h2>
+        <p>初期費用ゼロの静的サイトとして公開し、利用者が作ったカードの自然拡散で流入を増やす設計。将来は有料テンプレ、ショップ向けプロ機能、スポンサー枠、共同キャンペーンへ拡張できます。</p>
+      </div>
+      <div class="revenue-stack">
+        <div><strong>Free</strong><span>企画生成・カード保存</span></div>
+        <div><strong>Pro Kit</strong><span>Notion/Canvaテンプレ販売</span></div>
+        <div><strong>Partner</strong><span>学習/創作ツールの協賛枠</span></div>
+        <div><strong>School</strong><span>店舗/クリエイター向け伴走</span></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="analyticsDialog" class="analytics-dialog">
+    <form method="dialog">
+      <button class="close-btn" aria-label="閉じる">×</button>
+    </form>
+    <h2>Privacy Analytics</h2>
+    <p>このデモはCookieなし・外部送信なしで、端末内のイベントだけを集計します。Cloudflare Web Analytics等に置き換え可能な設計です。</p>
+    <div id="analyticsSummary" class="analytics-summary"></div>
+    <button id="resetAnalytics" class="secondary-btn" type="button">ローカル集計をリセット</button>
+  </dialog>
+
+  <canvas id="shareCanvas" width="1200" height="630" class="hidden" aria-hidden="true"></canvas>
+  <script src="app.js" defer></script>
+</body>
+</html>
